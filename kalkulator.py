@@ -1,3 +1,4 @@
+
 # kalkulator.py
 # Program Kalkulator Interaktif
 
@@ -13,6 +14,15 @@ def tampilkan_menu():
     print("=" * 35)
 
 
+# Fungsi untuk memvalidasi input angka
+def input_angka(pesan):
+    while True:
+        try:
+            return float(input(pesan))
+        except ValueError:
+            print("Input tidak valid! Masukkan angka yang benar.")
+
+
 def main():
     while True:
         tampilkan_menu()
@@ -21,29 +31,29 @@ def main():
 
         if pilihan == "1":
             print("\n--- PENJUMLAHAN ---")
-            a = float(input("Masukkan angka pertama: "))
-            b = float(input("Masukkan angka kedua: "))
+            a = input_angka("Masukkan angka pertama: ")
+            b = input_angka("Masukkan angka kedua: ")
             hasil = a + b
             print("Hasil penjumlahan:", hasil)
 
         elif pilihan == "2":
             print("\n--- PENGURANGAN ---")
-            a = float(input("Masukkan angka pertama: "))
-            b = float(input("Masukkan angka kedua: "))
+            a = input_angka("Masukkan angka pertama: ")
+            b = input_angka("Masukkan angka kedua: ")
             hasil = a - b
             print("Hasil pengurangan:", hasil)
 
         elif pilihan == "3":
             print("\n--- PERKALIAN ---")
-            a = float(input("Masukkan angka pertama: "))
-            b = float(input("Masukkan angka kedua: "))
+            a = input_angka("Masukkan angka pertama: ")
+            b = input_angka("Masukkan angka kedua: ")
             hasil = a * b
             print("Hasil perkalian:", hasil)
 
         elif pilihan == "4":
             print("\n--- PEMBAGIAN ---")
-            a = float(input("Masukkan angka pertama: "))
-            b = float(input("Masukkan angka kedua: "))
+            a = input_angka("Masukkan angka pertama: ")
+            b = input_angka("Masukkan angka kedua: ")
 
             if b == 0:
                 print("Error: Tidak dapat membagi dengan nol.")
@@ -61,3 +71,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
