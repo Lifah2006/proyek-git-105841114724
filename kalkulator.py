@@ -34,10 +34,22 @@ def main():
             print("Hasil pengurangan:", hasil)
 
         elif pilihan == "3":
-            print("Menu Perkalian dipilih.")
+            print("\n--- PERKALIAN ---")
+            a = float(input("Masukkan angka pertama: "))
+            b = float(input("Masukkan angka kedua: "))
+            hasil = a * b
+            print("Hasil perkalian:", hasil)
 
         elif pilihan == "4":
-            print("Menu Pembagian dipilih.")
+            print("\n--- PEMBAGIAN ---")
+            a = float(input("Masukkan angka pertama: "))
+            b = float(input("Masukkan angka kedua: "))
+
+            if b == 0:
+                print("Error: Tidak dapat membagi dengan nol.")
+            else:
+                hasil = a / b
+                print("Hasil pembagian:", hasil)
 
         elif pilihan == "5":
             print("Terima kasih telah menggunakan kalkulator.")
