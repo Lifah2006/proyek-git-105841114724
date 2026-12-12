@@ -20,16 +20,29 @@ def main():
         pilihan = input("Pilih menu (1-5): ")
 
         if pilihan == "1":
-            print("Menu Penjumlahan dipilih.")
+            print("\n--- PENJUMLAHAN ---")
+            a = float(input("Masukkan angka pertama: "))
+            b = float(input("Masukkan angka kedua: "))
+            hasil = a + b
+            print("Hasil penjumlahan:", hasil)
+
         elif pilihan == "2":
-            print("Menu Pengurangan dipilih.")
+            print("\n--- PENGURANGAN ---")
+            a = float(input("Masukkan angka pertama: "))
+            b = float(input("Masukkan angka kedua: "))
+            hasil = a - b
+            print("Hasil pengurangan:", hasil)
+
         elif pilihan == "3":
             print("Menu Perkalian dipilih.")
+
         elif pilihan == "4":
             print("Menu Pembagian dipilih.")
+
         elif pilihan == "5":
             print("Terima kasih telah menggunakan kalkulator.")
             break
+
         else:
             print("Pilihan tidak valid. Silakan pilih 1-5.")
 
